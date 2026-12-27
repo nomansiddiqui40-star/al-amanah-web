@@ -1,0 +1,6 @@
+{
+  "name": "Al Amanah Super Shop — Customer Portal",
+  "description": "Web layout converted from Android Jetpack Compose CustomerScreen: Admin Customer CRM, credit & due collection ledger, profit analytics, customer VIP pass, self-ordering storefront, live delivery tracking, and vehicle rental hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
